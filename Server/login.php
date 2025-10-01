@@ -2,7 +2,7 @@
  
 require("DBInfo.php");
  
-
+// Adding comment for login
 $query="select * from login where email= '". $_GET['email'] ."' and password= '". $_GET['password']."'";  // $usename=$_GET['username'];
 $result=  mysqli_query($connect, $query);
 if(! $result)
